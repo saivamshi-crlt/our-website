@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>T.Sai Vamshi — Portfolio</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">T.Sai Vamshi</a>
+      <nav class="nav" id="nav">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Hi, I'm T.Sai Vamshi</h1>
+        <p class="lead">A budding developer from NIT Patna — Roll No. 2513055 — Branch: AIDS.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#contact">Get in touch</a>
+          <a class="btn outline" href="https://github.com/saivamshi-crlt" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <!-- Simple decorative card to give a modern feel -->
+        <div class="card profile-card">
+          <div class="profile-initial">TS</div>
+          <div class="profile-meta">
+            <strong>T.Sai Vamshi</strong>
+            <small>NIT Patna • AIDS</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <!-- About content: short bio and quick facts -->
+      <div class="about-grid">
+        <div class="about-bio card">
+          <p>
+            I'm a student at NIT Patna studying in the AIDS department. I enjoy solving problems with code, learning
+            new technologies, and building small projects to deepen my understanding. I work with C and Python and
+            continuously explore software and algorithms.
+          </p>
+        </div>
+        <div class="about-facts">
+          <div class="fact card"><strong>College</strong><span>NIT Patna</span></div>
+          <div class="fact card"><strong>Roll No.</strong><span>2513055</span></div>
+          <div class="fact card"><strong>Branch</strong><span>AIDS</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <!-- Grid of skill cards -->
+      <div class="skills-grid">
+        <!-- Each card is beginner-friendly and labeled clearly -->
+        <div class="skill card">C Programming</div>
+        <div class="skill card">Python</div>
+        <div class="skill card">Git & GitHub</div>
+        <div class="skill card">Problem Solving</div>
+        <div class="skill card">Data Structures</div>
+        <div class="skill card">Algorithms</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-info card">
+          <h3>Get in touch</h3>
+          <p>Email: <a id="emailLink" href="mailto:sai231079@gmail">sai231079@gmail</a></p>
+          <p>GitHub: <a href="https://github.com/saivamshi-crlt" target="_blank" rel="noreferrer">saivamshi-crlt</a></p>
+          <button id="copyEmail" class="btn">Copy email</button>
+        </div>
+        <form class="contact-form card" id="contactForm" onsubmit="event.preventDefault(); document.getElementById('copyEmail').click();">
+          <label>Name (optional)
+            <input type="text" name="name" placeholder="Your name">
+          </label>
+          <label>Message
+            <textarea name="message" rows="4" placeholder="Short message"></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn primary">Copy email to contact</button>
+            <a class="btn outline" href="mailto:sai231079@gmail">Open email</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> T.Sai Vamshi — Built with HTML, CSS & JavaScript</small>
+      <div class="footer-links">
+        <a href="https://github.com/saivamshi-crlt" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
